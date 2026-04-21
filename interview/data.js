@@ -172,7 +172,24 @@ const THREE = [
     "Which do you like better, TV or the Internet?",
     "Which do you like to go to, the mountains or the beaches?",
     "Are you a student from any school?<br>Yes.-> Please tell me more.<br>No. -> What do you like to do when you are at home?",
-    "Are you good at playing music?<br>Yes.-> Please tell me more.<br>No.-> What are you good at?"
+    "Are you good at playing music?<br>Yes.-> Please tell me more.<br>No.-> What are you good at?",
+    "Do you enjoy shopping?<br>Yes. -> Why?<br>No. -> Why not?",
+    "Do you enjoy reading books?<br>Yes. -> Please tell me more?<br>No. -> Why not?",
+    "Do you enjoy studying English?<br>Yes. -> Please tell me more?<br>No.-> Why not?",
+    "Do you have a mobile phone (smart phone)?<br>Yes. -> Please tell me more?<br>No. -> Why not?",
+    "Do you have pets in your home?<br>Yes. -> Please tell me more?<br>No. -> What kind on pet would you like to have?",
+    "Do you like studying in your free time?<br>Yes. -> Please tell me more?<br>No.-> Why not?",
+    "Do you like eating at home?<br>Yes. -> Please tell me more?<br>No.-> Why not?",
+    "What time do you usually eat dinner?",
+    "Where are you going to go after this interview?",
+    "Where do you often go in your free time?",
+    "Where do you oftern go on Sundays?",
+    "Where do you like to go with your family?",
+    "Where do you want to visit in the future?",
+    "Where do you like to go on the weekends?",
+    "Which do you like better, Summer or Winter?",
+    "Which do you like better, TV or the Internet?",
+    "Which do you like to go to, the mountains or the beaches?"
 ]
 
-const PICK = [THREE, P2, P2PLUS, TWO];
+const PICK = [THREE, P2, TWO, TWO];
