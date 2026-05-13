@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+
+        table {
+            margin: 10px;
+            width: 200px;
+            height: 200px;
+        }
+
+        *{
+            font-size: 30px;
+            text-align: center;
+        }
+
+        #parent {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div id="parent"></div>
+
+
+    <script>
+
+        let parent = document.querySelector("#parent");
+
+        for (let z = 0; z < 12; z++) {
+            let table = document.createElement('table');
+
+            let tBody = document.createElement('tbody');
+
+            table.className = "styled-table";
+
+            for (let i = 0; i < 5; i++) {
+
+                let list = Array.from({ length: 90 }, (value, index) => index + 1).sort(() => Math.random() - 0.5);
+
+                let row = document.createElement('tr');
+
+                for (let j = 0; j < 5; j++) {
+                    let data = document.createElement('td');
+
+                    data.innerHTML = list.splice(Math.floor(Math.random() * list.length), 1);
+
+                    row.appendChild(data);
+
+                }
+
+                tBody.appendChild(row);
+
+            }
+
+            table.appendChild(tBody);
+            parent.appendChild(table);
+
+        }
+
+
+
+
+    </script>
+</body>
+
+</html>
