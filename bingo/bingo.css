@@ -1,0 +1,29 @@
+* {
+    font-size: 50px;
+}
+
+.bingo {
+    display: flex;
+    flex-direction: column;
+    width: 650px;
+    height: 450px;
+    border: 1px solid black;
+    margin-bottom: 50px;
+}
+
+.bingo-row {
+    display: flex;
+    flex-direction: row;
+    height: 17.66%;
+    width: 100%;
+}
+
+.bingo-block {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+}
+
