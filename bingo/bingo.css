@@ -2,13 +2,27 @@
     font-size: 50px;
 }
 
+#bingoCon {
+
+}
+
+.background {
+    position: absolute;
+    width: 680px;
+    height: 480px;
+    z-index: -1;
+    opacity: 0.5;
+}
+
 .bingo {
     display: flex;
     flex-direction: column;
-    width: 650px;
-    height: 450px;
+    width: 680px;
+    height: 480px;
     border: 1px solid black;
     margin-bottom: 50px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%; /* Stretches width & height */
 }
 
 .bingo-row {

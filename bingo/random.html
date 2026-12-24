@@ -32,7 +32,7 @@
 
     <script>
 
-        let numbers = Array.from({ length: 100 }, (v, i) => i).sort(() => Math.random() - 0.5);
+        let numbers = Array.from({ length: 99 }, (v, i) => i+1).sort(() => Math.random() - 0.5);
         let output = document.querySelector("#output");
 
         let index = 1;
@@ -41,8 +41,8 @@
             let number = numbers.splice(Math.floor(Math.random() * numbers.length), 1)[0];
             let div = document.createElement('div');
             div.className = "ball";
-            div.textContent = `${index}:${number}`;
-            output.appendChild(div);
+            div.innerHTML = `${index}:<mark>${number}</mark>`;
+            output.insertBefore(div, output.firstChild);
             index++;
         }
     </script>
