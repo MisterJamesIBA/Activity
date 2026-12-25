@@ -50,7 +50,7 @@ function makeTable(index){
 
 
 window.onload = function(){
-    for (let index = 0; index < 50; index++) {
+    for (let index = 0; index < 30; index++) {
         makeTable(index);
     }
 }

@@ -41,7 +41,7 @@
             let number = numbers.splice(Math.floor(Math.random() * numbers.length), 1)[0];
             let div = document.createElement('div');
             div.className = "ball";
-            div.innerHTML = `${index}:<mark>${number}</mark>`;
+            div.innerHTML = `${number}`;
             output.insertBefore(div, output.firstChild);
             index++;
         }
